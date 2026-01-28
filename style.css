@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle, #0b4d2a, #022);
+    font-family: Arial;
+    color: white;
+    text-align: center;
+}
+
+.table {
+    padding: 20px;
+}
+
+#timer {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 10px;
+    color: gold;
+}
+
+.dice-box {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.dice {
+    width: 70px;
+    height: 70px;
+    background: white;
+    color: black;
+    font-size: 30px;
+    line-height: 70px;
+    margin: 10px;
+    border-radius: 12px;
+}
+
+.shake {
+    animation: shake 0.2s infinite;
+}
+
+@keyframes shake {
+    0% { transform: rotate(0); }
+    25% { transform: rotate(10deg); }
+    50% { transform: rotate(0); }
+    75% { transform: rotate(-10deg); }
+    100% { transform: rotate(0); }
+}
+
+.bet button {
+    font-size: 20px;
+    padding: 10px 25px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#road {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 300px;
+    margin: auto;
+}
+
+.road-item {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin: 3px;
+}
+
+.tai {
+    background: red;
+}
+
+.xiu {
+    background: blue;
+}
